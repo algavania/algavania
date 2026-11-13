@@ -82,9 +82,9 @@
     <img src="https://github-readme-stats-six-phi-39.vercel.app/api?username=algavania&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&include_all_commits=true" alt="Alga's GitHub Stats" height="165" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-six-phi-39.vercel.app/api/top-langs/?username=algavania&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-six-phi-39.vercel.app/api/top-langs/?username=algavania&layout=compact&theme=default&hide_border=true">
-    <img src="https://github-readme-stats-six-phi-39.vercel.app/api/top-langs/?username=algavania&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" height="165" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-six-phi-39.vercel.app/api/top-langs/?username=algavania&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&exclude_repo=testing&hide=jupyter%20notebook">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-six-phi-39.vercel.app/api/top-langs/?username=algavania&layout=compact&theme=default&hide_border=true&exclude_repo=testing&hide=jupyter%20notebook">
+    <img src="https://github-readme-stats-six-phi-39.vercel.app/api/top-langs/?username=algavania&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&exclude_repo=testing&hide=jupyter%20notebook" alt="Top Languages" height="165" />
   </picture>
 </div>
 
