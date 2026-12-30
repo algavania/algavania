@@ -9,10 +9,6 @@ Mobile, web, backend, and whatever else the project needs.<br />
 
 - [senada](https://github.com/algavania/senada) - Native macOS menu bar app for synced Spotify Desktop lyrics. `Swift`
 - [isar-viewer](https://github.com/algavania/isar-viewer) - Web viewer and inspector for Flutter Isar (`.isar`) database files. `TypeScript`
-- [isacs_mobile](https://github.com/algavania/isacs_mobile) - Mobile app for an integrated semi-automatic chopper system. `Flutter, ESP32, Firebase, Gemini API`
-- [K3LAR](https://github.com/algavania/kelar_flutter) ([backend](https://github.com/algavania/kelar-be)) - IoT air quality monitoring system. `Flutter, Flask, ESP32, Firebase`
-- [Laras](https://play.google.com/store/apps/details?id=com.agilepdbl.laras&pcampaignid=web_share) ([web](https://laras.agileteknik.com)) - Mental health self-care app. `Flutter, Laravel, React, SQLite`
-- [LARE Jatim](https://play.google.com/store/apps/details?id=com.forumanak.lare_jatim&hl=id) - Child protection app with real-time chat. `Flutter, Firebase`
 
 ### Stack
 
