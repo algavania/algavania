@@ -1,9 +1,18 @@
-# Alga
-
-Mobile, web, backend, and whatever else the project needs.<br />
-*In the era of AI, knowing a bit of everything is pretty useful.*
-
-[algavania.com](https://algavania.com) · [LinkedIn](https://linkedin.com/in/algavania)
+<div align="center">
+  <h1>Alga</h1>
+  <p>
+    Mobile, web, backend, and whatever else the project needs.<br />
+    <em>In the era of AI, knowing a bit of everything is pretty useful.</em>
+  </p>
+  <p>
+    <a href="https://algavania.com" target="_blank">
+      <img src="https://img.shields.io/badge/Portfolio-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+    </a>
+    <a href="https://linkedin.com/in/algavania" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+  </p>
+</div>
 
 ### Open Source
 
@@ -33,7 +42,7 @@ Mobile, web, backend, and whatever else the project needs.<br />
 
 ### GitHub Stats
 
-<p>
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-six-phi-39.vercel.app/api?username=algavania&show_icons=true&theme=github_dark&hide_border=true&bg_color=00000000&include_all_commits=true">
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-six-phi-39.vercel.app/api?username=algavania&show_icons=true&theme=default&hide_border=true&bg_color=00000000&include_all_commits=true">
