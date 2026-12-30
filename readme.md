@@ -5,7 +5,7 @@ Mobile, web, backend, and whatever else the project needs.<br />
 
 [algavania.com](https://algavania.com) · [LinkedIn](https://linkedin.com/in/algavania)
 
-### Projects
+### Open Source
 
 - [senada](https://github.com/algavania/senada) - Native macOS menu bar app for synced Spotify Desktop lyrics. `Swift`
 - [isar-viewer](https://github.com/algavania/isar-viewer) - Web viewer and inspector for Flutter Isar (`.isar`) database files. `TypeScript`
@@ -28,6 +28,8 @@ Mobile, web, backend, and whatever else the project needs.<br />
 - 1st Winner - HMPSSI UNISNU 2024 (National Web Design)
 - 2nd Winner - IMRO 2023 (International IoT)
 - 2nd Winner - INVFEST X ISF 8.0 2023 (National Android Development)
+
+*...and 7 other awards.*
 
 ### GitHub Stats
 
